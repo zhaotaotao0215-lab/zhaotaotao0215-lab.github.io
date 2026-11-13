@@ -167,13 +167,16 @@ a:focus-visible {
 
 .updates-list {
   margin: 0;
-  padding: 0;
+  padding: 8px 0;
   list-style: none;
 }
 
 .updates-list li {
-  padding: 8px 0;
   overflow-wrap: anywhere;
+}
+
+.updates-list li + li {
+  margin-top: 6px;
 }
 
 .updates-list time {
