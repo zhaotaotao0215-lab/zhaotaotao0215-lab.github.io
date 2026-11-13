@@ -11,15 +11,15 @@ https://zhaotaotao0215-lab.github.io/
 ## 页面内容
 
 - 固定侧栏与学术主页式信息排版
-- 研究动态、正式论文链接与引用文件
+- 研究动态、正式论文链接与引用文件统一放在 Updates
 - 独立的论文详情页、检索词和标准引用数据
 
 ## 研究成果
 
-主页论文列表：
+主页 Updates（旧的 `#publications` 链接仍然有效）：
 
 ```text
-https://zhaotaotao0215-lab.github.io/#publications
+https://zhaotaotao0215-lab.github.io/#updates
 ```
 
 目前收录三篇英文论文，每篇都有独立页面、DOI、出版社链接、中英文检索摘要、规范主题词以及 BibTeX、RIS 和 JSON 引用数据：
@@ -70,7 +70,7 @@ http://127.0.0.1:8765/
 
 ## 内容维护
 
-- 新增论文：在主页的 Publications 中补充条目，并在 `research/` 中添加独立论文页。
+- 新增论文：在主页的 Updates 中补充条目，并在 `research/` 中添加独立论文页。
 - 更新外链：保持 `target="_blank"` 和 `rel="noopener noreferrer"`。
 - 更新主页样式：修改 `academic.css`。
 
