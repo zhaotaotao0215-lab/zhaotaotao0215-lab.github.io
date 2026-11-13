@@ -176,10 +176,6 @@ a:focus-visible {
   overflow-wrap: anywhere;
 }
 
-.updates-list li + li {
-  border-top: 1px solid var(--soft-line);
-}
-
 .updates-list time {
   font-weight: 700;
   white-space: nowrap;
