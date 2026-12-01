@@ -28,6 +28,10 @@ https://zhaotaotao0215-lab.github.io/#publications
 - *Leader-actuated synchronization-herdability in chaotic networks*. [DOI](https://doi.org/10.1016/j.chaos.2026.119004)
 - *Broadcast Herdability of Stochastic Swarm Densities*. [DOI](https://doi.org/10.1016/j.cnsns.2026.110727)
 
+主页另设 Preprints，区分预印本与期刊论文：
+
+- *Three-Dimensional Active Defense of a Surface Target*. Taotao Zhao, Zhijian Ji, Lanhao Zhao. [arXiv:2611.39327](https://arxiv.org/abs/2611.39327) [eess.SY]，v1 提交于 2026-11-29。元数据于 2026-12-01 按 arXiv 详情页核对，未作为期刊录用或出版记录。
+
 辅助入口：
 
 - [研究主题与中英文关键词](https://zhaotaotao0215-lab.github.io/research/topics/)

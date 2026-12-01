@@ -2,13 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://zhaotaotao0215-lab.github.io/research/</id>
   <title>Taotao Zhao Research Publications</title>
-  <updated>2026-10-09T00:00:00+08:00</updated>
+  <updated>2026-12-01T00:00:00+08:00</updated>
   <link rel="self" href="https://zhaotaotao0215-lab.github.io/research/feed.xml" />
   <link rel="alternate" href="https://zhaotaotao0215-lab.github.io/#publications" />
   <author>
     <name>Taotao Zhao</name>
     <uri>https://orcid.org/0009-0008-2184-6554</uri>
   </author>
+  <entry>
+    <id>https://arxiv.org/abs/2611.39327</id>
+    <title>Three-Dimensional Active Defense of a Surface Target</title>
+    <updated>2026-12-01T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://arxiv.org/abs/2611.39327" />
+    <link rel="related" type="application/pdf" href="https://arxiv.org/pdf/2611.39327" />
+    <category term="preprint" />
+    <category term="pursuit-evasion games" />
+    <category term="active target defense" />
+    <summary>Preprint by Taotao Zhao, Zhijian Ji, and Lanhao Zhao; arXiv:2611.39327 [eess.SY], v1 submitted 29 November 2026. A three-dimensional target-attacker-defender game with a surface-constrained target, aerial attacker and defender, and nonzero capture radii.</summary>
+  </entry>
   <entry>
     <id>https://doi.org/10.1088/1361-6501/aea0f5</id>
     <title>Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis</title>

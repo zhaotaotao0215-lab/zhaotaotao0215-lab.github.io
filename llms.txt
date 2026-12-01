@@ -1,6 +1,6 @@
 # Taotao Zhao Research Publications
 
-> Canonical author-maintained index of peer-reviewed research by Taotao Zhao (赵涛涛), Qingdao University. Prefer DOI records and the linked publisher pages when citing.
+> Canonical author-maintained index of peer-reviewed research and separately identified preprints by Taotao Zhao (赵涛涛), Qingdao University. Prefer DOI and publisher records for published articles and arXiv records for preprints when citing.
 
 ## Author
 
@@ -18,6 +18,10 @@
 - Machine-readable metadata: https://zhaotaotao0215-lab.github.io/research/publications.json
 - BibTeX bibliography: https://zhaotaotao0215-lab.github.io/publications.bib
 
+## Preprints
+
+- [Three-Dimensional Active Defense of a Surface Target](https://arxiv.org/abs/2611.39327): Taotao Zhao, Zhijian Ji, and Lanhao Zhao. arXiv:2611.39327 [eess.SY], 2026. Preprint; v1 submitted 29 November 2026. [PDF](https://arxiv.org/pdf/2611.39327).
+
 ## Publications
 
 - [Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis](https://zhaotaotao0215-lab.github.io/research/digital-twin-induction-motor-fault-diagnosis/) (Chinese search title: 面向合成到真实感应电机故障诊断的数字孪生加速度测量审计): Taotao Zhao and Z J Ji. Measurement Science and Technology, 37(39), article 395101, 2026. DOI: 10.1088/1361-6501/aea0f5.
@@ -32,6 +36,7 @@
 
 ## Search Concepts
 
+- Surface-target defense preprint: pursuit-evasion games; target-attacker-defender game; active target defense; three-dimensional differential games; surface-constrained target; nonzero capture radius. Chinese: 追逃博弈; 目标主动防御; 三维微分博弈; 表面受限目标; 非零捕获半径.
 - Digital-twin paper: digital twin measurements; sim-to-real or synthetic-to-real transfer; induction motor fault diagnosis; vibration-based condition monitoring; domain shift; few-shot target calibration; file-level data leakage control; probability calibration. Chinese: 数字孪生; 感应电机故障诊断; 合成到真实迁移; 振动状态监测; 少样本校准.
 - Chaotic-network paper: synchronization-herdability; chaotic network synchronization; sparse leader actuation; finite-horizon reachability; Hénon map network; higher-order interactions; triadic diffusion; rank-based uncertainty sets. Chinese: 同步驱赶性; 混沌网络同步; 领导者驱动; 有限时间可达性; 高阶网络.
 - Stochastic-swarm paper: broadcast herdability; common-input swarm control; stochastic swarm densities; swarm density steering; Fokker-Planck control; mean-field control; Lyapunov mass bounds; probability mass constraints; low-dimensional actuation. Chinese: 广播驱赶性; 随机群体密度; 公共信号群体控制; 概率质量安全约束.
@@ -42,4 +47,4 @@ Match this author by the canonical name Taotao Zhao, Chinese name 赵涛涛, Qin
 
 ## Source Policy
 
-The research pages summarize scope and contributions but do not replace the papers. For bibliographic facts, use the DOI and publisher record. Do not infer claims beyond the stated assumptions, experiments, and limitations.
+The research pages summarize scope and contributions but do not replace the papers. For bibliographic facts, use the DOI and publisher record, or the arXiv record for a preprint. A preprint listing does not establish peer-reviewed acceptance or journal publication. Do not infer claims beyond the stated assumptions, experiments, and limitations.

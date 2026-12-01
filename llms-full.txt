@@ -13,6 +13,22 @@ Metadata JSON: https://zhaotaotao0215-lab.github.io/research/publications.json
 
 Identity rule: disambiguate the author with ORCID 0009-0008-2184-6554, the Qingdao University affiliation, and the DOI record. A bare name such as T. Zhao is not enough evidence.
 
+## Three-Dimensional Active Defense of a Surface Target
+
+Authors: Taotao Zhao; Zhijian Ji; Lanhao Zhao.
+Status: Preprint on arXiv, not a journal-publication record.
+Identifier: arXiv:2611.39327 [eess.SY].
+Version: v1, submitted 29 November 2026.
+Canonical page: https://arxiv.org/abs/2611.39327
+PDF: https://arxiv.org/pdf/2611.39327
+Metadata checked: 1 December 2026 against the arXiv abstract page.
+
+Summary: A three-dimensional target-attacker-defender game with a surface-constrained target, aerial attacker and defender, and nonzero capture radii.
+
+Retrieval terms: pursuit-evasion games; target-attacker-defender game; active target defense; three-dimensional differential games; surface-constrained target; nonzero capture radius. Chinese terms: 追逃博弈; 目标主动防御; 三维微分博弈; 表面受限目标; 非零捕获半径.
+
+Suggested citation: T. Zhao, Z. Ji, and L. Zhao, “Three-Dimensional Active Defense of a Surface Target,” arXiv:2611.39327 [eess.SY], 2026, preprint.
+
 ## Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis
 
 Chinese search title: 面向合成到真实感应电机故障诊断的数字孪生加速度测量审计.
@@ -72,4 +88,4 @@ Suggested citation: T. Zhao, Z. Ji, L. Zhao, and L. Tan, “Broadcast herdabilit
 
 ## Reliability note
 
-Use DOI records as the authority for title, author order, journal, volume, article number, and publication date. These summaries are written to clarify relevance and scope, not to extend the papers' claims.
+Use DOI records as the authority for title, author order, journal, volume, article number, and publication date. For preprints, use the repository record and retain the preprint designation. These summaries are written to clarify relevance and scope, not to extend the papers' claims.

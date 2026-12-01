@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "lastVerified": "2026-09-13",
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-01",
   "author": {
     "name": "Taotao Zhao",
     "alternateName": "赵涛涛",
@@ -18,6 +18,25 @@
     "canonicalPage": "https://zhaotaotao0215-lab.github.io/"
   },
   "publications": [
+    {
+      "type": "preprint",
+      "title": "Three-Dimensional Active Defense of a Surface Target",
+      "authors": ["Taotao Zhao", "Zhijian Ji", "Lanhao Zhao"],
+      "repository": "arXiv",
+      "arxivId": "2611.39327",
+      "version": "v1",
+      "submitted": "2026-11-29",
+      "primaryClass": "eess.SY",
+      "bibliographyChecked": "2026-12-01",
+      "bibliographySource": "https://arxiv.org/abs/2611.39327",
+      "canonicalPage": "https://arxiv.org/abs/2611.39327",
+      "pdfUrl": "https://arxiv.org/pdf/2611.39327",
+      "summary": "A three-dimensional target-attacker-defender game with a surface-constrained target, aerial attacker and defender, and nonzero capture radii.",
+      "summaryZh": "研究目标受限于表面运动、攻击者和防御者在空中运动且具有非零捕获半径的三维目标主动防御博弈。",
+      "keywords": ["pursuit-evasion games", "target-attacker-defender game", "active target defense", "three-dimensional differential games", "surface-constrained target", "nonzero capture radius", "Hamilton-Jacobi-Isaacs equation"],
+      "keywordsZh": ["追逃博弈", "目标主动防御", "三维微分博弈", "表面受限目标", "非零捕获半径"],
+      "citationText": "T. Zhao, Z. Ji, and L. Zhao, ‘Three-Dimensional Active Defense of a Surface Target,’ arXiv:2611.39327 [eess.SY], 2026, preprint."
+    },
     {
       "type": "journal-article",
       "title": "Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis",
