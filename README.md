@@ -32,6 +32,10 @@ https://zhaotaotao0215-lab.github.io/#publications
 
 - *Three-Dimensional Active Defense of a Surface Target*. Taotao Zhao, Zhijian Ji, Lanhao Zhao. [arXiv:2611.39327](https://arxiv.org/abs/2611.39327) [eess.SY]，v1 提交于 2026-11-29。元数据于 2026-12-01 按 arXiv 详情页核对，未作为期刊录用或出版记录。
 
+中文期刊论文：
+
+- 赵涛涛、赵兰浩、纪志坚、谭琳蓉、李基贺，《基于分层博弈的二阶多智能体系统分组编队》，《控制与决策》。[DOI](https://doi.org/10.13195/j.kzyjc.2026.0290)；[知网网络首发](https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003)。首发时间为 **2026-11-16 15:44:58（北京时间）**，不是此前主页写的 6 月。2026-12-01 按知网网络首发 PDF 封面及正文首页核对，已同步主页、BibTeX、JSON、引用页和检索索引；当前联网工具未能打开 DOI、知网及期刊网页，未据此补填卷期页码。
+
 辅助入口：
 
 - [研究主题与中英文关键词](https://zhaotaotao0215-lab.github.io/research/topics/)

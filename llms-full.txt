@@ -29,6 +29,22 @@ Retrieval terms: pursuit-evasion games; target-attacker-defender game; active ta
 
 Suggested citation: T. Zhao, Z. Ji, and L. Zhao, “Three-Dimensional Active Defense of a Surface Target,” arXiv:2611.39327 [eess.SY], 2026, preprint.
 
+## 基于分层博弈的二阶多智能体系统分组编队
+
+English title: Grouped formation control of second-order multi-agent systems based on hierarchical games.
+Authors: 赵涛涛; 赵兰浩; 纪志坚; 谭琳蓉; 李基贺.
+Journal: 控制与决策 (Control and Decision).
+Status: Journal article, network-first publication.
+Published online: 2026-11-16 15:44:58, Asia/Shanghai (UTC+08:00), not June 2026.
+DOI: https://doi.org/10.13195/j.kzyjc.2026.0290
+CNKI network-first URL: https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003
+Publisher page: https://kzyjc.alljournals.cn/kzyjc/article/abstract/2026-0290
+Metadata checked: 1 December 2026 against the CNKI network-first PDF cover and first article page. The web pages were not accessible through the current browsing tool. Volume, issue and page numbers are not supplied here because they were not verified.
+
+Retrieval terms from the paper: 多智能体系统; 分组编队; 分层博弈; 纳什均衡; 状态掩蔽; 协同控制.
+
+Suggested citation: 赵涛涛, 赵兰浩, 纪志坚, 谭琳蓉, 李基贺. 基于分层博弈的二阶多智能体系统分组编队[J/OL]. 控制与决策, 2026（网络首发：2026-11-16）. DOI: 10.13195/j.kzyjc.2026.0290.
+
 ## Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis
 
 Chinese search title: 面向合成到真实感应电机故障诊断的数字孪生加速度测量审计.

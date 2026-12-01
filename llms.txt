@@ -24,6 +24,7 @@
 
 ## Publications
 
+- [基于分层博弈的二阶多智能体系统分组编队](https://doi.org/10.13195/j.kzyjc.2026.0290): 赵涛涛、赵兰浩、纪志坚、谭琳蓉、李基贺。《控制与决策》，网络首发时间：2026-11-16 15:44:58（Asia/Shanghai）。DOI: 10.13195/j.kzyjc.2026.0290。[CNKI](https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003)。题名、作者、DOI 和首发时间按知网网络首发 PDF 核对；不填未经核实的卷期页码。
 - [Auditing digital-twin acceleration measurements for synthetic-to-real induction motor fault diagnosis](https://zhaotaotao0215-lab.github.io/research/digital-twin-induction-motor-fault-diagnosis/) (Chinese search title: 面向合成到真实感应电机故障诊断的数字孪生加速度测量审计): Taotao Zhao and Z J Ji. Measurement Science and Technology, 37(39), article 395101, 2026. DOI: 10.1088/1361-6501/aea0f5.
 - [Leader-actuated synchronization-herdability in chaotic networks](https://zhaotaotao0215-lab.github.io/research/leader-actuated-synchronization-herdability/) (Chinese search title: 混沌网络中的领导者驱动同步驱赶性): Taotao Zhao, Zhijian Ji, Lanhao Zhao, and Linrong Tan. Chaos, Solitons & Fractals 212, 119004, 2026. DOI: 10.1016/j.chaos.2026.119004.
 - [Broadcast herdability of stochastic swarm densities](https://zhaotaotao0215-lab.github.io/research/broadcast-herdability-stochastic-swarms/) (Chinese search title: 随机群体密度的广播驱赶性): Taotao Zhao, Zhijian Ji, Lanhao Zhao, and Linrong Tan. Communications in Nonlinear Science and Numerical Simulation 163, Part 6, 110727, November 2026. DOI: 10.1016/j.cnsns.2026.110727.
@@ -36,6 +37,7 @@
 
 ## Search Concepts
 
+- Hierarchical-game formation paper: 多智能体系统; 分组编队; 分层博弈; 纳什均衡; 状态掩蔽; 协同控制. English title: Grouped formation control of second-order multi-agent systems based on hierarchical games.
 - Surface-target defense preprint: pursuit-evasion games; target-attacker-defender game; active target defense; three-dimensional differential games; surface-constrained target; nonzero capture radius. Chinese: 追逃博弈; 目标主动防御; 三维微分博弈; 表面受限目标; 非零捕获半径.
 - Digital-twin paper: digital twin measurements; sim-to-real or synthetic-to-real transfer; induction motor fault diagnosis; vibration-based condition monitoring; domain shift; few-shot target calibration; file-level data leakage control; probability calibration. Chinese: 数字孪生; 感应电机故障诊断; 合成到真实迁移; 振动状态监测; 少样本校准.
 - Chaotic-network paper: synchronization-herdability; chaotic network synchronization; sparse leader actuation; finite-horizon reachability; Hénon map network; higher-order interactions; triadic diffusion; rank-based uncertainty sets. Chinese: 同步驱赶性; 混沌网络同步; 领导者驱动; 有限时间可达性; 高阶网络.

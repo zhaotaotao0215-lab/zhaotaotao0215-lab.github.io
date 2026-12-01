@@ -19,6 +19,27 @@
   },
   "publications": [
     {
+      "type": "journal-article",
+      "title": "基于分层博弈的二阶多智能体系统分组编队",
+      "titleEn": "Grouped formation control of second-order multi-agent systems based on hierarchical games",
+      "authors": ["赵涛涛", "赵兰浩", "纪志坚", "谭琳蓉", "李基贺"],
+      "journal": "控制与决策",
+      "journalEn": "Control and Decision",
+      "publicationStatus": "network-first",
+      "publishedOnline": "2026-11-16",
+      "publishedOnlineTimestamp": "2026-11-16T15:44:58+08:00",
+      "doi": "10.13195/j.kzyjc.2026.0290",
+      "doiUrl": "https://doi.org/10.13195/j.kzyjc.2026.0290",
+      "cnkiUrl": "https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003",
+      "publisherUrl": "https://kzyjc.alljournals.cn/kzyjc/article/abstract/2026-0290",
+      "canonicalPage": "https://doi.org/10.13195/j.kzyjc.2026.0290",
+      "bibliographyChecked": "2026-12-01",
+      "bibliographySource": "https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003",
+      "verificationMethod": "CNKI network-first PDF cover and first article page",
+      "keywordsZh": ["多智能体系统", "分组编队", "分层博弈", "纳什均衡", "状态掩蔽", "协同控制"],
+      "citationText": "赵涛涛, 赵兰浩, 纪志坚, 谭琳蓉, 李基贺. 基于分层博弈的二阶多智能体系统分组编队[J/OL]. 控制与决策, 2026（网络首发：2026-11-16）. DOI: 10.13195/j.kzyjc.2026.0290."
+    },
+    {
       "type": "preprint",
       "title": "Three-Dimensional Active Defense of a Surface Target",
       "authors": ["Taotao Zhao", "Zhijian Ji", "Lanhao Zhao"],
