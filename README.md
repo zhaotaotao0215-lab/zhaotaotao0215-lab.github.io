@@ -84,16 +84,18 @@ http://127.0.0.1:8765/
 
 ## 浏览量与搜索展示
 
-- 页脚使用 [Hits Counter](https://hitscounter.dev/) 的实时计数图片，按“今日 / 累计”显示；今日以 Asia/Shanghai 时区计算。目前仅主页接入，固定使用主页规范网址作为计数标识，不按查询参数或章节拆分。
-- 新服务从 2026-10-06 接入时开始计数，包含部署测试访问，不补算或编造旧服务和历史数据。图片请求次数不是独立访客、论文阅读量或引用次数；浏览器缓存、拦截器、机器人和直接访问图片可能影响统计。
-- `pageviews.js` 只在 `zhaotaotao0215-lab.github.io` 加载计数图片；本地、文件和预览页面不计数。不加载第三方 JavaScript，也不读取浏览器存储生成假计数。计数请求会向服务提供方发送主页公开网址及正常网络请求信息；图片使用 `no-referrer`。
-- 服务失败或超过 15 秒未加载时提供“重试”，迟到的成功响应仍可显示计数。不自动反复请求刷量。第三方免费服务不提供永久可用性保证；更换服务时应如实标注新的统计起点。
+- 2026-12-03 将页脚计数更换为支持跨域 JSON 读取的 [CountAPI](https://countapi.mileshilliard.com/)（[官方源码](https://github.com/syntaxerror019/countapi)），只显示自该日期起的累计浏览量。专用标识为 `zhaotaotao0215-lab-github-io-home-20261203`，不按查询参数或章节拆分；包含部署测试访问。
+- 每次正式主页加载仅请求一次 `/api/v1/hit/{key}`。若失败或 10 秒超时，尝试一次同一计数器的只读 `/api/v1/get/{key}`；手动“重试”也只读，不会再次加一。每次请求独立限时 10 秒，不自动循环请求。
+- 原 Hits Counter 从 2026-10-06 接入；2026-12-03 实测其计数接口和历史查询接口均返回 HTTP 500，无法核实或迁移旧总量。不删除旧服务记录，也不补算或编造旧浏览量。[旧服务历史入口](https://hitscounter.dev/history?url=https%3A%2F%2Fzhaotaotao0215-lab.github.io%2F)保留供服务恢复后核对。
+- 仅将接口确认的非负安全整数及确认时间缓存在本浏览器 `localStorage` 中。网络故障时显示“最近确认”并在提示中注明北京时间；不把缓存值自行加一，不把缓存冒充实时计数。无有效缓存且接口不可用时仍如实提示故障，提供重试。禁用浏览器存储不影响在线读取。
+- `pageviews.js` 只在 `zhaotaotao0215-lab.github.io` 请求计数，本地、文件和预览页面不计数。不加载第三方 JavaScript，不传送 Cookie 或页面 Referer；服务方仍会收到公开标识及正常网络请求信息。免费公共计数接口可被外部请求影响，不等于独立访客、论文阅读量或引用次数，也不是防篡改审计统计。第三方免费服务不提供永久可用性保证。
 - 已移除与学术主页无关的 `nm/` 课程作品集，内容可从 Git 历史恢复；保留照片、论文详情、引用文件与检索验证文件。
 - 网页标题、搜索摘要、分享标题和站点名称统一为学术主页信息， favicon 为 TZ 字母标识。旧版故事文字已经不在当前页面中。
 - 搜索引擎决定最终展示的标题和摘要；发布后仍需等待重新抓取。可在 Google Search Console 使用网址检查请求重新编入索引，不能保证立即刷新或固定展示文字。参考 [Google 标题链接说明](https://developers.google.com/search/docs/appearance/title-link?hl=zh-cn)与[摘要说明](https://developers.google.com/search/docs/appearance/snippet?hl=zh-cn)。
 
 ## 维护检查清单
 
+- 计数回归测试使用 Node.js 内置测试运行器：`node --test tests/pageviews.test.cjs`，所有计数请求均为模拟，不增加真实浏览量。
 - 公开链接、论文链接和邮箱链接可以正常打开。
 - 手机宽度下头像、个人信息和长论文标题不挤压。
 - DOI、出版社页面与 BibTeX、RIS、CSL-JSON 文件保持可用。
