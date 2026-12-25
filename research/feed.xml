@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://zhaotaotao0215-lab.github.io/research/</id>
   <title>Taotao Zhao Research Publications</title>
-  <updated>2026-12-01T00:00:00+08:00</updated>
+  <updated>2026-12-25T21:40:00+08:00</updated>
   <link rel="self" href="https://zhaotaotao0215-lab.github.io/research/feed.xml" />
   <link rel="alternate" href="https://zhaotaotao0215-lab.github.io/#publications" />
   <author>
@@ -24,12 +24,12 @@
     <id>https://doi.org/10.13195/j.kzyjc.2026.0290</id>
     <title>基于分层博弈的二阶多智能体系统分组编队</title>
     <published>2026-11-16T15:44:58+08:00</published>
-    <updated>2026-12-01T00:00:00+08:00</updated>
+    <updated>2026-12-25T21:40:00+08:00</updated>
     <link rel="alternate" href="https://doi.org/10.13195/j.kzyjc.2026.0290" />
     <link rel="related" href="https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003" />
     <category term="分组编队" />
     <category term="分层博弈" />
-    <summary>赵涛涛、赵兰浩、纪志坚、谭琳蓉、李基贺发表于《控制与决策》的网络首发论文。首发时间为 2026-11-16 15:44:58（北京时间），DOI: 10.13195/j.kzyjc.2026.0290。</summary>
+    <summary>赵涛涛、赵兰浩、纪志坚、谭琳蓉、李基贺，《控制与决策》，2027，42(1)：111–122。知网网络首发时间为 2026-11-16 15:44:58（北京时间），期刊官网在线发布日期为 2026-12-22，列示出版日期为 2027-01-10。DOI: 10.13195/j.kzyjc.2026.0290。</summary>
   </entry>
   <entry>
     <id>https://doi.org/10.1088/1361-6501/aea0f5</id>

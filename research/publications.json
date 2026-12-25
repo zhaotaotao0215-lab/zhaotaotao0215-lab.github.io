@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "lastVerified": "2026-09-13",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-25",
   "author": {
     "name": "Taotao Zhao",
     "alternateName": "赵涛涛",
@@ -25,7 +25,13 @@
       "authors": ["赵涛涛", "赵兰浩", "纪志坚", "谭琳蓉", "李基贺"],
       "journal": "控制与决策",
       "journalEn": "Control and Decision",
-      "publicationStatus": "network-first",
+      "publicationStatus": "issue-assigned",
+      "year": "2027",
+      "volume": "42",
+      "issue": "1",
+      "pages": "111-122",
+      "issuePublicationDate": "2027-01-10",
+      "publisherOnlineDate": "2026-12-22",
       "publishedOnline": "2026-11-16",
       "publishedOnlineTimestamp": "2026-11-16T15:44:58+08:00",
       "doi": "10.13195/j.kzyjc.2026.0290",
@@ -33,11 +39,12 @@
       "cnkiUrl": "https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003",
       "publisherUrl": "https://kzyjc.alljournals.cn/kzyjc/article/abstract/2026-0290",
       "canonicalPage": "https://doi.org/10.13195/j.kzyjc.2026.0290",
-      "bibliographyChecked": "2026-12-01",
-      "bibliographySource": "https://link.cnki.net/urlid/21.1124.TP.20261116.1102.003",
-      "verificationMethod": "CNKI network-first PDF cover and first article page",
+      "bibliographyChecked": "2026-12-25",
+      "bibliographySource": "https://kzyjc.alljournals.cn/kzyjc/article/abstract/2026-0290",
+      "verificationMethod": "Publisher article record, issue contents and typeset PDF; CNKI network-first date retained",
+      "pdfUrl": "https://kzyjc.alljournals.cn/kzyjc/article/pdf/2026-0290",
       "keywordsZh": ["多智能体系统", "分组编队", "分层博弈", "纳什均衡", "状态掩蔽", "协同控制"],
-      "citationText": "赵涛涛, 赵兰浩, 纪志坚, 谭琳蓉, 李基贺. 基于分层博弈的二阶多智能体系统分组编队[J/OL]. 控制与决策, 2026（网络首发：2026-11-16）. DOI: 10.13195/j.kzyjc.2026.0290."
+      "citationText": "赵涛涛, 赵兰浩, 纪志坚, 谭琳蓉, 李基贺. 基于分层博弈的二阶多智能体系统分组编队[J]. 控制与决策, 2027, 42(1): 111–122. DOI: 10.13195/j.kzyjc.2026.0290."
     },
     {
       "type": "preprint",
