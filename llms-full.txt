@@ -13,6 +13,22 @@ Metadata JSON: https://zhaotaotao0215-lab.github.io/research/publications.json
 
 Identity rule: disambiguate the author with ORCID 0009-0008-2184-6554, the Qingdao University affiliation, and the DOI record. A bare name such as T. Zhao is not enough evidence.
 
+## Helly Numbers of Reach-Avoid Games
+
+Authors: Taotao Zhao; Zhijian Ji.
+Status: Preprint on arXiv. The arXiv comments state that it was submitted to IEEE Transactions on Automatic Control; this is not an acceptance or journal-publication record.
+Identifier: arXiv:2612.25999 [eess.SY].
+Version: v1, submitted 16 December 2026 at 06:44:39 UTC.
+Canonical page: https://arxiv.org/abs/2612.25999
+PDF: https://arxiv.org/pdf/2612.25999
+Metadata checked: 31 December 2026 against the arXiv abstract page.
+
+Summary: A Helly-type framework relating winning pursuer coalitions in reach-avoid games to convex geometry, with coalition-size bounds under stated speed, target-convexity, and obstacle assumptions.
+
+Retrieval terms: reach-avoid games; pursuit-evasion games; Helly's theorem; coalition bounds; convex geometry; LP-type problems; set packing. Chinese terms: 到达-规避博弈; 追逃博弈; Helly 定理; 联盟规模界; 凸几何; 集合打包.
+
+Suggested citation: T. Zhao and Z. Ji, “Helly Numbers of Reach-Avoid Games,” arXiv:2612.25999 [eess.SY], 2026, preprint.
+
 ## Three-Dimensional Active Defense of a Surface Target
 
 Authors: Taotao Zhao; Zhijian Ji; Lanhao Zhao.

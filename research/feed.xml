@@ -2,13 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://zhaotaotao0215-lab.github.io/research/</id>
   <title>Taotao Zhao Research Publications</title>
-  <updated>2026-12-25T21:40:00+08:00</updated>
+  <updated>2026-12-31T18:21:58+08:00</updated>
   <link rel="self" href="https://zhaotaotao0215-lab.github.io/research/feed.xml" />
   <link rel="alternate" href="https://zhaotaotao0215-lab.github.io/#publications" />
   <author>
     <name>Taotao Zhao</name>
     <uri>https://orcid.org/0009-0008-2184-6554</uri>
   </author>
+  <entry>
+    <id>https://arxiv.org/abs/2612.25999</id>
+    <title>Helly Numbers of Reach-Avoid Games</title>
+    <published>2026-12-16T06:44:39Z</published>
+    <updated>2026-12-31T18:21:58+08:00</updated>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.25999" />
+    <link rel="related" type="application/pdf" href="https://arxiv.org/pdf/2612.25999" />
+    <category term="preprint" />
+    <category term="reach-avoid games" />
+    <category term="Helly's theorem" />
+    <summary>Preprint by Taotao Zhao and Zhijian Ji; arXiv:2612.25999 [eess.SY], v1 submitted 16 December 2026. A Helly-type framework relating winning pursuer coalitions in reach-avoid games to convex geometry, with coalition-size bounds under stated speed, target-convexity, and obstacle assumptions.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2611.39327</id>
     <title>Three-Dimensional Active Defense of a Surface Target</title>

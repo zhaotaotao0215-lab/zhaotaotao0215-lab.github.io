@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "lastVerified": "2026-09-13",
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-31",
   "author": {
     "name": "Taotao Zhao",
     "alternateName": "赵涛涛",
@@ -18,6 +18,28 @@
     "canonicalPage": "https://zhaotaotao0215-lab.github.io/"
   },
   "publications": [
+    {
+      "type": "preprint",
+      "title": "Helly Numbers of Reach-Avoid Games",
+      "authors": ["Taotao Zhao", "Zhijian Ji"],
+      "repository": "arXiv",
+      "arxivId": "2612.25999",
+      "version": "v1",
+      "submitted": "2026-12-16",
+      "submittedTimestamp": "2026-12-16T06:44:39Z",
+      "primaryClass": "eess.SY",
+      "publicationStatus": "preprint",
+      "submittedTo": "IEEE Transactions on Automatic Control",
+      "bibliographyChecked": "2026-12-31",
+      "bibliographySource": "https://arxiv.org/abs/2612.25999",
+      "canonicalPage": "https://arxiv.org/abs/2612.25999",
+      "pdfUrl": "https://arxiv.org/pdf/2612.25999",
+      "summary": "A Helly-type framework relating winning pursuer coalitions in reach-avoid games to convex geometry, with coalition-size bounds under stated speed, target-convexity, and obstacle assumptions.",
+      "summaryZh": "利用 Helly 定理研究到达-规避博弈中的获胜追捕者联盟，并分析速度、目标凸性及障碍条件对联盟规模界的影响。",
+      "keywords": ["reach-avoid games", "pursuit-evasion games", "Helly's theorem", "coalition bounds", "convex geometry", "LP-type problems", "set packing"],
+      "keywordsZh": ["到达-规避博弈", "追逃博弈", "Helly 定理", "联盟规模界", "凸几何", "集合打包"],
+      "citationText": "T. Zhao and Z. Ji, ‘Helly Numbers of Reach-Avoid Games,’ arXiv:2612.25999 [eess.SY], 2026, preprint."
+    },
     {
       "type": "journal-article",
       "title": "基于分层博弈的二阶多智能体系统分组编队",

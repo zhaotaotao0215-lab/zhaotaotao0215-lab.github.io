@@ -30,6 +30,7 @@ https://zhaotaotao0215-lab.github.io/#publications
 
 主页另设 Preprints，区分预印本与期刊论文：
 
+- *Helly Numbers of Reach-Avoid Games*. Taotao Zhao, Zhijian Ji. [arXiv:2612.25999](https://arxiv.org/abs/2612.25999) [eess.SY]，v1 提交于 2026-12-16。元数据于 2026-12-31 按 arXiv 详情页核对；作者备注为已投稿 IEEE Transactions on Automatic Control，未作为期刊录用或出版记录。
 - *Three-Dimensional Active Defense of a Surface Target*. Taotao Zhao, Zhijian Ji, Lanhao Zhao. [arXiv:2611.39327](https://arxiv.org/abs/2611.39327) [eess.SY]，v1 提交于 2026-11-29。元数据于 2026-12-01 按 arXiv 详情页核对，未作为期刊录用或出版记录。
 
 中文期刊论文：
